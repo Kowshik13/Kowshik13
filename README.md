@@ -4,7 +4,7 @@ DevOps & Production Engineer — keeping critical systems running, then making t
 
 [LinkedIn](https://linkedin.com/in/kowshik-raja-a314bb202) · [Twitter/X](https://twitter.com/im_Kowshik7) · [Email](mailto:kowshik.raja.fr@gmail.com)
 
-Currently on production ops for a regulated banking environment: incident response within SLA, Ansible automation, kernel patching, SSL/TLS lifecycle, and a legacy server migration. Before that, built AWS infra and backend services from zero at a startup, including a fraud-detection model running in production.
+Currently on a DevOps & production for a regulated banking environment: incident response within SLA, Ansible automation, kernel patching, SSL/TLS lifecycle, and a legacy server migration. Before that, built AWS infra and backend services from zero at a startup, including a fraud-detection model running in production.
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
